@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2090-k-radius-subarray-averages) |
 | [2097-valid-arrangement-of-pairs](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2295-replace-elements-in-an-array](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -584,12 +585,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/2007kartik/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/2007kartik/LeetCode-Solutions/tree/master/0856-score-of-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/2007kartik/LeetCode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/2007kartik/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/2007kartik/LeetCode-Solutions/tree/master/0316-remove-duplicate-letters) |
+| [2104-sum-of-subarray-ranges](https://github.com/2007kartik/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Graph Theory
 |  |
 | ------- |
